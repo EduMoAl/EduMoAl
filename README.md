@@ -27,7 +27,7 @@
 | push_swap | Sorting with two stacks and the fewest operations | done |
 | Python Modules 0–4 | Python fundamentals | done |
 
-<sub>42 repositories are private for now.</sub>
+<sub>Find my projects at EMA_42.</sub>
 
 ### Tools
 
