@@ -27,7 +27,7 @@
 | push_swap | Sorting with two stacks and the fewest operations | done |
 | Python Modules 0–4 | Python fundamentals | done |
 
-<sub>Find my projects at EMA_42.</sub>
+<sub>You can find my projects in the [EMA_42](https://github.com/EduMoAl/EMA_42) repository..</sub>
 
 ### Tools
 
