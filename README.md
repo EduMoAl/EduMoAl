@@ -14,8 +14,8 @@
 
 ### About me
 
-- **Maths:** BSc in Mathematics at Universitat de Barcelona. GPA 7.78/10, with three *Matrícula de Honor* (top distinction).
-- **Code:** student at 42 Barcelona, a peer-to-peer coding school. All my submitted projects scored 100/100. I write my own code; AI is my tutor, not my programmer.
+- **Maths:** BSc in Mathematics at Universitat de Barcelona.
+- **Code:** student at 42 Barcelona, a peer-to-peer coding school.
 
 ### 42 Barcelona
 
